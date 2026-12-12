@@ -1,0 +1,10 @@
+Verificação,Resultado,Esperado,Situação
+Total de registros,30,30,APROVADO
+Total de colunas,7,7,APROVADO
+Valores ausentes,0,0,APROVADO
+Registros duplicados,0,0,APROVADO
+Datas duplicadas,0,0,APROVADO
+Datas faltantes,0,0,APROVADO
+Datas fora do período,0,0,APROVADO
+Temperaturas inconsistentes,0,0,APROVADO
+Precipitações negativas,0,0,APROVADO
